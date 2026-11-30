@@ -83,7 +83,7 @@ Use our prebuilt SDKs to get up and running quickly.
   <tr>
     <td>Go</td>
     <td>Ruby</td>
-    <td>PHP (coming soon)</td>
+    <td>PHP</td>
   </tr>
 </table>
 </div>
